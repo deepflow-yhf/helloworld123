@@ -1,2 +1,2 @@
-It's a wonderful beginning for me! I really love CTF and I hope everything will move on smoothly.
+It's a wonderful beginning for me!
 ## Let's start with MISC!! ##
